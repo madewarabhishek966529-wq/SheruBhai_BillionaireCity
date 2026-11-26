@@ -61,3 +61,15 @@ git commit -m "Implement prototype city gameplay"
 ```
 
 Do not run `git push` unless the project owner explicitly asks for it. To connect your own remote later, add it yourself with `git remote add origin <YOUR_REPOSITORY_URL>`. Adding a remote does not push anything.
+
+
+## Version 2.0 — story and content expansion
+
+Added:
+- `Docs/STORY_BIBLE.md`: original three-act family/business story with wife, children, mother, Chintu, rival and multiple endings.
+- `Docs/REEL_ACTIVITY_CATALOG.md`: 110 distinct optional reel-inspired playable activities.
+- `Docs/TECH_STACK_AND_SETUP.md`: languages, software, engine choice and practical build order.
+- `Docs/CONTENT_PRODUCTION_TRACKER.md`: production checklist.
+- `Prompts/MASTER_AGENT_PROMPT_V2.md`: expanded AI coding-agent prompt.
+
+Main story target is 3–4 hours by design; actual runtime must be measured in playtests. The 110 activities are a backlog/specification, not finished gameplay.
