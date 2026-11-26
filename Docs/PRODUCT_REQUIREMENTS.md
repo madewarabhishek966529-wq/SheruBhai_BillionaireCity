@@ -1,81 +1,41 @@
-# Product Requirements — Sheru Bhai: Billionaire City
+# Product Requirements — Android Single-Player
 
 ## Product summary
+An original stylized high-quality 3D open-world story/lifestyle game for Android phones, played offline in landscape orientation. The player controls Sheru Bhai, a fictional white-lion billionaire, exploring Navapur, driving luxury vehicles, interacting with citizens, managing properties and navigating family and business drama.
 
-A third-person 3D open-world billionaire lifestyle simulator. The player controls Sheru Bhai, an original anthropomorphic white lion character with a confident, humorous personality and a recognizable white luxury suit / gold-accessory look.
+## Core loop
+Explore on foot or by vehicle; meet NPCs; complete story missions and short activities; earn in-game money; buy vehicles/properties/outfits; improve fame, family relationships and city reputation; unlock new district chunks and events.
 
-The core fantasy is exploration, driving, collecting luxury assets, interacting with a lively city, gifting money, hosting events, and building a business/property empire.
+## First playable Android vertical slice
+- Touch-first third-person movement and camera.
+- One compact stylized district.
+- One drivable vehicle with touch controls.
+- One NPC interaction and gifting transaction.
+- Wallet and local save/load.
+- One mission with dialogue, objective, checkpoint and reward.
+- Landscape UI safe-area support.
+- Successful install and play on a physical Android phone.
 
-## Core player loop
+## Full game targets
+- Main story: 3–4 hours measured in playtests.
+- Family cast: Sheru, Meera, Veer, Tara, Amma and Chintu.
+- Three-act campaign and multiple endings.
+- District-based city expansion, mansion, garage, selected vehicles, properties and businesses.
+- Curated side activities from the 110-item backlog.
+- Offline single-player; no online account or multiplayer requirement.
 
-1. Explore the city on foot or in a vehicle.
-2. Meet NPCs and discover activities.
-3. Complete challenges, missions, and businesses to earn in-game money.
-4. Buy vehicles, properties, outfits, and experiences.
-5. Improve fame, relationships, and city reputation.
-6. Unlock new districts, events, and luxury experiences.
+## Mobile-specific requirements
+- Scalable Low/Medium/High graphics profiles.
+- Touch controls, safe-area support, adjustable UI and camera sensitivity.
+- Pause/resume and interruption-safe saving.
+- Local save versioning and recovery.
+- Bounded NPC/traffic/physics counts and district streaming.
+- Measure performance, memory, thermals, battery and load times on real devices.
 
-## MVP scope (first playable milestone)
-
-Must be playable before adding more content:
-- Third-person character movement, camera orbit, jump and interaction.
-- One compact city district with a safe, walkable layout.
-- Three drivable vehicles with enter/exit and basic driving.
-- Ten NPCs with idle/wander behavior and interaction prompts.
-- Wallet and bank balance.
-- Give-money interaction with confirmation and transaction history.
-- Money-throw action using pooled visual pickups/effects.
-- One purchasable mansion with an explorable interior.
-- One garage that stores owned vehicles.
-- At least five Hindi/Roman-Hindi dialogue lines.
-- Save/load for player money, owned assets, mission state and player transform.
-
-## Post-MVP systems
-
-### World
-- Districts: Billionaire Hills, Downtown, Royal Street, Shopping District, Beach City, Airport, Industrial Area, Village, Entertainment District.
-- Day/night cycle and weather.
-- Pedestrian and traffic simulation.
-- Streaming / additive scene loading.
-
-### Character
-- Walk, run, sprint, jump, idle, interact, gift, throw cash, sit, talk, celebrate and dance animations.
-- Outfits, jewellery, sunglasses and accessory customization.
-
-### Vehicles
-- Hypercars, supercars, sedans, SUVs, off-road vehicles, motorcycles, trucks, helicopters, jets and boats.
-- Customization, repairs, garage storage, vehicle delivery, fuel as an optional gameplay setting.
-- Flight and watercraft handling are later milestones, not MVP blockers.
-
-### Economy
-- Cash, bank balance, asset value, expenses and income.
-- Shops, property purchases, businesses, upgrades and passive income.
-- Prevent negative balances and duplicate purchase exploits.
-
-### NPCs
-- Citizen archetypes, shopkeepers, drivers, security, staff, family and VIPs.
-- Distinct reactions to gifts, fame, relationship and context.
-- Avoid violent crowd pile-ups: use crowd avoidance, clear reaction states and capped agent density.
-
-### Fame and events
-- Recognition, selfies, invitations, public events, parties, convoy appearances and charity missions.
-- Fame must unlock content, not just display a number.
-
-## Design principles
-
-- The city must feel active but remain performant.
-- NPC reactions should be varied and readable.
-- Money effects should look spectacular without spawning thousands of physics objects.
-- Interactions must be context-sensitive and accessible.
-- All important UI controls must perform real actions.
-- Avoid pay-to-win mechanics and real-money gambling.
-- The tone is comedic, extravagant and non-realistic in its wealth fantasy.
-
-## Out of scope for MVP
-
-- A huge seamless AAA city.
-- Hundreds of fully simulated NPCs.
-- Full aircraft, yacht, casino and business simulation.
-- Online multiplayer.
-- Real-money economy or gambling.
-- Exact reproduction of any existing game or creator's assets.
+## Out of scope
+- PC and console builds.
+- Multiplayer or persistent online world.
+- Seamless AAA-scale city with hundreds of fully simulated NPCs.
+- Mandatory cloud account/backend.
+- Unbounded realistic traffic, aircraft and physics simulation.
+- Copying any GTA or creator-owned content.
