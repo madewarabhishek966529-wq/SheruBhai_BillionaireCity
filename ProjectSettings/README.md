@@ -1,0 +1,1 @@
+Unity editor version is intentionally not pinned in this starter kit. Open the project with an installed Unity 6 LTS editor through Unity Hub; Unity will generate the local ProjectVersion.txt and editor-specific settings. Use the same editor version across collaborators once development begins.
