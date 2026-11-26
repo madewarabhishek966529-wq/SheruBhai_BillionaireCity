@@ -12,10 +12,13 @@
 .vscode/
 *.csproj
 *.sln
+*.slnx
 *.user
 *.pidb
 *.booproj
 *.svclog
 *.pdb
+*.apk
+*.aab
 .DS_Store
 Thumbs.db
